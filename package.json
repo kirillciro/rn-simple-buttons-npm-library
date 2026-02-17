@@ -50,14 +50,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/kstrunkov/rn-simple-buttons.git"
+    "url": "git+https://github.com/kirillciro/rn-simple-buttons-npm-library.git"
   },
   "author": "K.Strunkov <ciro.me@icloud.com> (https://github.com/kirillciro)",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/kstrunkov/rn-simple-buttons/issues"
+    "url": "https://github.com/kirillciro/rn-simple-buttons-npm-library/issues"
   },
-  "homepage": "https://github.com/kstrunkov/rn-simple-buttons#readme",
+  "homepage": "https://github.com/kirillciro/rn-simple-buttons-npm-library#readme",
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
